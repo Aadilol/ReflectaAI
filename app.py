@@ -9,7 +9,7 @@ import re
 import os
 
 # === Gemini Client Setup ===
-api_key = "AIzaSyCfQF-IORV8C6NH_k0FcYUyuicsTXH5eUg"
+api_key = ""
 client = genai.Client(api_key=api_key)
 
 # === Emotion Detection Model ===
